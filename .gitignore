@@ -1,0 +1,12 @@
+# Input data (not distributed with this repository)
+data/
+analysis_data.Rdata
+
+# Analysis outputs
+results/
+temp/
+
+# R session files
+.RData
+.Rhistory
+.Rproj.user/
