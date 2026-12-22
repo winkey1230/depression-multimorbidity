@@ -92,7 +92,7 @@ Run the scripts in numerical order from the repository root. Scripts read inputs
 
 ### Notes on individual scripts
 
-- `scripts/02_get_pair_effects.R` accepts optional command-line arguments: `Rscript scripts/02_get_pair_effects.R [sex] [exposure_status] [ncores]`. Defaults: `overall 1 10`. Use `exposure_status = 0` to analyze the non-depressed population.
+- `scripts/02_get_pair_effects.R` accepts optional command-line arguments: `Rscript scripts/02_get_pair_effects.R [exposure_status] [ncores]`. Defaults: `overall 1 10`. Use `exposure_status = 0` to analyze the non-depressed population.
 - `scripts/04_mortality_decomposition_incident.R` and `scripts/05_mortality_decomposition_cumulative.R` accept optional command-line arguments: `[DEBUG_N] [N_BOOT]`.
 - `scripts/08_pathway_interaction.R` accepts optional command-line arguments: `[DEBUG_N] [ncore] [variant|assemble]`. Run the `exclude` (default) and `include` variants, then run `Rscript scripts/08_pathway_interaction.R assemble` to create the combined xlsx file.
 
